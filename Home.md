@@ -12,7 +12,7 @@ The GAUSS table creator provides a set of tools for formatting, creating, and ex
 The table creator library can be installed in GAUSS using the GAUSS installation wizard. This can be using the official release source code which is stored in the zip file `tabout.zip`. Full directions for installing the library can be found in the repository ![README](gauss_table_creator/README.md).
 
 All command references for the functions within the tabout library can be found in the `doc` directory. The procedures include:
-*  [tableSetAsterisk](gauss_table_creator/docs/tablesetasterisk.md)
+*  [tableSetAsterisk](https://github.com/ec78/gauss_table_creator/blob/master/docs/tablesetasterisk.md)
 *  [tableSetBracket](gauss_table_creator/docs/tablesetbracket.md)
 *  [tableSetColumnHeaders](gauss_table_creator/docs/tablesetcolumnheaders.md)
 *  [tableSetExports](gauss_table_creator/docs/tablesetexports.md)
