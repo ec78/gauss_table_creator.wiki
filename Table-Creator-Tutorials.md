@@ -77,20 +77,20 @@ tableSetSigFig(&tblCtl, 6);
 ```
 
 #### Adding significance asterisks to the table
-A key feature of many publication quality tables are indicators of significance. Asterisks for indicating significance levels can be added to the table using the `tableSetAsterisk` procedure. This procedure requires a string input indicating the value that the asterisks should be included on. An optional 3x1 vector input specifying the significance level p-value cut-off values can also be included. Default p-value cut-offs of 10%, 5% and 1% are used if no cut-off levels are specified:
+A key feature of many publication quality tables is an indicator of variable significance. Asterisks for indicating significance levels can be added to the table using the `tableSetAsterisk` procedure. This procedure requires a string input indicating the value that the asterisks should be included on. An optional 3x1 vector input specifying the significance level cut-off values can also be included. Default p-value cut-offs of 10%, 5% and 1% are used if no cut-off levels are specified:
 ```
 //Set up asterisks
 tableSetAsterisk(&tblCtl, "coefficients");
 ```
 
 #### Adding brackets around values
-Adding brackets around values can help make tables more readable. The procedure `tableSetBrackets` sets brackets around a specified value on the table. This function requires a string input indicating which value, coefficients, standard errors, t-stats, or p-values to place brackets around:
+Adding brackets around values can help make tables more readable. The procedure `tableSetBrackets` sets brackets around a specified value on the table. This function requires a string input indicating which value, coefficients, standard errors, t-stats, or p-values, to place brackets around:
 ```
 //Set up brackets
 tableSetBrackets(&tblCtl, "se");
 ```
 #### Setting up table export
-Once created the table can be exported to Excel for easy future use. This is controlled using the `tableSetExport` procedure. This procedure allows you to set the export filename and the filetype:
+Once created, the table can be exported to Excel for easy future use. This is controlled using the `tableSetExport` procedure. This procedure allows you to set the export filename and the filetype:
 ```
 //Export Table
 tableSetExport(&tblCtl,"TableOutOLS");
@@ -102,7 +102,7 @@ struct regressEstimateTable regEstTab;
 regEstTab = outputTable(tblCtl, oOut.b, oOut.stderr);
 ```
 
-Once the `outputTable` is called the following table is saved in the file `TableOutOLS` printed to the GAUSS output screen:
+Once the `outputTable` is called the following table is saved in the file `TableOutOLS` and printed to the GAUSS output screen:
 ~~~
 OLS Regression
 ----------------------------------
