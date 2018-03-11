@@ -3,7 +3,7 @@ This tutorial will demonstrate how to use the GAUSS table creator library to cus
 * [Loading the tabout library](#library_loading)
 * [Running and OLS regression in GAUSS](#running_ols)
 * [Using the tableControl structure to format a table](#tablecontrol)
-* [Calling the outputTable function](#outputTable)
+* [Calling the outputTable function](#outputtable)
 
 ### <a id="library_loading"></a>Loading the tabout library
 Prior to using any of the tabout library tools, the library must be loaded. Detailed directions on loading the library are included in the repository [README file](https://github.com/ec78/gauss_table_creator/blob/master/README.md). This tutorial uses the `library tabout` statement to load the file:
@@ -27,14 +27,14 @@ oOut = olsmt(oc0, filename, "mpg~weight + length");
 print;
 print;
 ```
-### <a id="outputtable"></a>Creating a table using `outputTable`
+### </a>Creating a table using `outputTable`
 The table creator function for generating publication tables is `outputTable`
 >  struct regressEstimateTable regEstTab;  
 >  regEstTab = outputTable(tableCtl, coeff [, se, tstat, pval])  
 
 This function requires at least two inputs, the `tableControl` structure and a vector of coefficients. In addition, it accepts up to three optional arguments. The optional can include a vector of standard error, a vector of t-stats, and a vector of p-val. These must be entered as inputs into `outputTable` in that order.
 
-### <a id="tableControl"></a>The `tableControl` structure
+### <a id="tablecontrol"></a>The `tableControl` structure
 The `tableControl` structure houses the variables that are used to control the look and format of the table. This tutorial will not cover all the details of GAUSS structures. For a more detailed explanation of structures please see the the GAUSS tutorials ["Why Learn to Use Structures?"](https://www.aptech.com/resources/tutorials/why-learn-to-use-structures/) and ["A gentle introduction to using structures"](https://www.aptech.com/resources/tutorials/a-gentle-introduction-to-using-structures/).  
 
 The first step to using the `tableControl` structure is to declare an instance of the structure. The default values for the members in the `tableControl` structure can be set using the `tableGetDefaults` function:
